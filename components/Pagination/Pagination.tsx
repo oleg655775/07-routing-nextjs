@@ -1,3 +1,4 @@
+'use client'
 import { useCallback } from "react";
 import ReactPaginate from "react-paginate";
 
@@ -33,4 +34,5 @@ export default function Pagination({
       nextLabel="→"
       previousLabel="←"
     />
-  )
+  );
+}
